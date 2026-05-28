@@ -1,26 +1,60 @@
 [
   {
-    "_id": "6a11589d2aae1026a14d3b7d",
-    "airline": "sam2",
-    "source": "delhi",
-    "destination": "banglore",
-    "route": "delhi-banglore",
-    "departure_time": "10:30",
-    "arrival_time": "12:30",
-    "duration": "2h",
+    "_id": "6a11d12264221afc78e77d9b",
+    "airline": "SpiceJet",
+    "source": "Ahmedabad",
+    "destination": "Hyderabad",
+    "route": "Ahmedabad-Hyderabad",
+    "departure_time": "10:25",
+    "arrival_time": "12:45",
+    "duration": "2:20",
     "stops": 0,
-    "price": 5000,
-    "date_of_journey": "2026-05-23",
+    "price": 10000,
+    "date_of_journey": "2026-05-30",
     "additional_info": "No info",
-    "created_at": "2026-05-23T07:34:53.122000",
-    "updated_at": "2026-05-23T07:34:53.122000",
-    "duration_minutes": 120
+    "created_at": "2026-05-23T16:09:06.431000",
+    "updated_at": "2026-05-25T06:45:05.380000",
+    "duration_minutes": 2
   },
   {
-    "_id": "6a0f135dd02866300d665c85",
+    "_id": "6a11d18b64221afc78e77d9c",
+    "airline": "Air  India",
+    "source": "Delhi",
+    "destination": "Mumbai",
+    "route": "Delhi-Mumbai",
+    "departure_time": "9:00",
+    "arrival_time": "14:00",
+    "duration": "2:00",
+    "stops": 0,
+    "price": 8000,
+    "date_of_journey": "2026-05-27",
+    "additional_info": "No info",
+    "created_at": "2026-05-23T16:10:51.350000",
+    "updated_at": "2026-05-23T16:23:20.408000",
+    "duration_minutes": 2
+  },
+  {
+    "_id": "6a11d35c64221afc78e77d9d",
+    "airline": "Indigo",
+    "source": "Bangalore",
+    "destination": "Goa",
+    "route": "Bangalore-Goa",
+    "departure_time": "16:00",
+    "arrival_time": "17:15",
+    "duration": "1:15",
+    "stops": 0,
+    "price": 2500,
+    "date_of_journey": "2026-05-27",
+    "additional_info": "No info",
+    "created_at": "2026-05-23T16:18:36.708000",
+    "updated_at": "2026-05-23T16:18:36.708000",
+    "duration_minutes": 1
+  },
+  {
+    "_id": "6a11d6ce7769a9deb910274c",
     "airline": "Air India",
     "source": "Goa",
-    "destination": "banglore",
+    "destination": "Patna",
     "route": "GOA-VAR-AHM-NAG-PAT",
     "departure_time": "21:55",
     "arrival_time": "08:05",
@@ -29,11 +63,10 @@
     "stops": 3,
     "price": 12724,
     "date_of_journey": "2020-06-03",
-    "additional_info": "Business class available",
-    "updated_at": "2026-05-22T17:13:03.492000"
+    "additional_info": "Business class available"
   },
   {
-    "_id": "6a0f135dd02866300d665c84",
+    "_id": "6a11d6ce7769a9deb910274b",
     "airline": "Alliance Air",
     "source": "Cochin",
     "destination": "Lucknow",
@@ -48,7 +81,7 @@
     "additional_info": "Business class available"
   },
   {
-    "_id": "6a0f135dd02866300d665c83",
+    "_id": "6a11d6ce7769a9deb910274a",
     "airline": "Alliance Air",
     "source": "Bhubaneswar",
     "destination": "Raipur",
@@ -63,7 +96,7 @@
     "additional_info": "Extra baggage allowed"
   },
   {
-    "_id": "6a0f135dd02866300d665c82",
+    "_id": "6a11d6ce7769a9deb9102749",
     "airline": "Air India",
     "source": "Lucknow",
     "destination": "Varanasi",
@@ -78,7 +111,7 @@
     "additional_info": "Limited seats"
   },
   {
-    "_id": "6a0f135dd02866300d665c81",
+    "_id": "6a11d6ce7769a9deb9102748",
     "airline": "SpiceJet",
     "source": "Indore",
     "destination": "Guwahati",
@@ -93,7 +126,7 @@
     "additional_info": "In-flight meal not included"
   },
   {
-    "_id": "6a0f135dd02866300d665c80",
+    "_id": "6a11d6ce7769a9deb9102747",
     "airline": "Alliance Air",
     "source": "Pune",
     "destination": "Cochin",
@@ -108,7 +141,7 @@
     "additional_info": "WiFi available"
   },
   {
-    "_id": "6a0f135dd02866300d665c7f",
+    "_id": "6a11d6ce7769a9deb9102746",
     "airline": "TruJet",
     "source": "Mumbai",
     "destination": "Delhi",
@@ -123,7 +156,7 @@
     "additional_info": "Red-eye flight"
   },
   {
-    "_id": "6a0f135dd02866300d665c7e",
+    "_id": "6a11d6ce7769a9deb9102745",
     "airline": "SpiceJet",
     "source": "Goa",
     "destination": "Jaipur",
@@ -138,7 +171,7 @@
     "additional_info": "In-flight meal not included"
   },
   {
-    "_id": "6a0f135dd02866300d665c7d",
+    "_id": "6a11d6ce7769a9deb9102744",
     "airline": "Star Air",
     "source": "Patna",
     "destination": "Pune",
@@ -153,7 +186,7 @@
     "additional_info": "WiFi available"
   },
   {
-    "_id": "6a0f135dd02866300d665c7c",
+    "_id": "6a11d6ce7769a9deb9102743",
     "airline": "Alliance Air",
     "source": "Delhi",
     "destination": "Patna",
@@ -168,7 +201,7 @@
     "additional_info": "Extra baggage allowed"
   },
   {
-    "_id": "6a0f135dd02866300d665c7b",
+    "_id": "6a11d6ce7769a9deb9102742",
     "airline": "Vistara",
     "source": "Lucknow",
     "destination": "Pune",
@@ -183,7 +216,7 @@
     "additional_info": "New aircraft"
   },
   {
-    "_id": "6a0f135dd02866300d665c7a",
+    "_id": "6a11d6ce7769a9deb9102741",
     "airline": "IndiGo",
     "source": "Delhi",
     "destination": "Jaipur",
@@ -198,7 +231,7 @@
     "additional_info": "Limited seats"
   },
   {
-    "_id": "6a0f135dd02866300d665c79",
+    "_id": "6a11d6ce7769a9deb9102740",
     "airline": "Akasa Air",
     "source": "Mumbai",
     "destination": "Kolkata",
@@ -213,7 +246,7 @@
     "additional_info": "Limited seats"
   },
   {
-    "_id": "6a0f135dd02866300d665c78",
+    "_id": "6a11d6ce7769a9deb910273f",
     "airline": "Air India",
     "source": "Jaipur",
     "destination": "Mumbai",
@@ -228,7 +261,7 @@
     "additional_info": "Business class available"
   },
   {
-    "_id": "6a0f135dd02866300d665c77",
+    "_id": "6a11d6ce7769a9deb910273e",
     "airline": "AirAsia India",
     "source": "Lucknow",
     "destination": "Kolkata",
@@ -243,7 +276,7 @@
     "additional_info": "WiFi available"
   },
   {
-    "_id": "6a0f135dd02866300d665c76",
+    "_id": "6a11d6ce7769a9deb910273d",
     "airline": "Akasa Air",
     "source": "Lucknow",
     "destination": "Raipur",
@@ -258,7 +291,7 @@
     "additional_info": "Limited seats"
   },
   {
-    "_id": "6a0f135dd02866300d665c75",
+    "_id": "6a11d6ce7769a9deb910273c",
     "airline": "Vistara",
     "source": "Delhi",
     "destination": "Ahmedabad",
@@ -273,7 +306,7 @@
     "additional_info": "New aircraft"
   },
   {
-    "_id": "6a0f135dd02866300d665c74",
+    "_id": "6a11d6ce7769a9deb910273b",
     "airline": "AirAsia India",
     "source": "Chennai",
     "destination": "Kolkata",
@@ -288,7 +321,7 @@
     "additional_info": "1 Long layover"
   },
   {
-    "_id": "6a0f135dd02866300d665c73",
+    "_id": "6a11d6ce7769a9deb910273a",
     "airline": "IndiGo",
     "source": "Kolkata",
     "destination": "Raipur",
@@ -303,7 +336,7 @@
     "additional_info": "Red-eye flight"
   },
   {
-    "_id": "6a0f135dd02866300d665c72",
+    "_id": "6a11d6ce7769a9deb9102739",
     "airline": "Star Air",
     "source": "Lucknow",
     "destination": "Chennai",
@@ -318,7 +351,7 @@
     "additional_info": "WiFi available"
   },
   {
-    "_id": "6a0f135dd02866300d665c71",
+    "_id": "6a11d6ce7769a9deb9102738",
     "airline": "SpiceJet",
     "source": "Hyderabad",
     "destination": "Indore",
@@ -333,7 +366,7 @@
     "additional_info": "Extra baggage allowed"
   },
   {
-    "_id": "6a0f135dd02866300d665c70",
+    "_id": "6a11d6ce7769a9deb9102737",
     "airline": "Star Air",
     "source": "Mumbai",
     "destination": "Kolkata",
@@ -348,7 +381,7 @@
     "additional_info": "WiFi available"
   },
   {
-    "_id": "6a0f135dd02866300d665c6f",
+    "_id": "6a11d6ce7769a9deb9102736",
     "airline": "GoAir",
     "source": "Mumbai",
     "destination": "Nagpur",
@@ -363,7 +396,7 @@
     "additional_info": "Limited seats"
   },
   {
-    "_id": "6a0f135dd02866300d665c6e",
+    "_id": "6a11d6ce7769a9deb9102735",
     "airline": "SpiceJet",
     "source": "Surat",
     "destination": "Patna",
@@ -378,7 +411,7 @@
     "additional_info": "In-flight meal not included"
   },
   {
-    "_id": "6a0f135dd02866300d665c6d",
+    "_id": "6a11d6ce7769a9deb9102734",
     "airline": "Vistara",
     "source": "Bhubaneswar",
     "destination": "Lucknow",
@@ -393,7 +426,7 @@
     "additional_info": "New aircraft"
   },
   {
-    "_id": "6a0f135dd02866300d665c6c",
+    "_id": "6a11d6ce7769a9deb9102733",
     "airline": "TruJet",
     "source": "Cochin",
     "destination": "Indore",
@@ -408,7 +441,7 @@
     "additional_info": "No info"
   },
   {
-    "_id": "6a0f135dd02866300d665c6b",
+    "_id": "6a11d6ce7769a9deb9102732",
     "airline": "Vistara",
     "source": "Lucknow",
     "destination": "Guwahati",
@@ -423,7 +456,7 @@
     "additional_info": "Red-eye flight"
   },
   {
-    "_id": "6a0f135dd02866300d665c6a",
+    "_id": "6a11d6ce7769a9deb9102731",
     "airline": "Air India",
     "source": "Bhubaneswar",
     "destination": "Mumbai",
@@ -438,7 +471,7 @@
     "additional_info": "WiFi available"
   },
   {
-    "_id": "6a0f135dd02866300d665c69",
+    "_id": "6a11d6ce7769a9deb9102730",
     "airline": "Star Air",
     "source": "Hyderabad",
     "destination": "Pune",
@@ -453,7 +486,7 @@
     "additional_info": "Red-eye flight"
   },
   {
-    "_id": "6a0f135dd02866300d665c68",
+    "_id": "6a11d6ce7769a9deb910272f",
     "airline": "IndiGo",
     "source": "Jaipur",
     "destination": "Guwahati",
@@ -468,7 +501,7 @@
     "additional_info": "Business class available"
   },
   {
-    "_id": "6a0f135dd02866300d665c67",
+    "_id": "6a11d6ce7769a9deb910272e",
     "airline": "SpiceJet",
     "source": "Indore",
     "destination": "Lucknow",
@@ -483,7 +516,7 @@
     "additional_info": "Limited seats"
   },
   {
-    "_id": "6a0f135dd02866300d665c66",
+    "_id": "6a11d6ce7769a9deb910272d",
     "airline": "Air India",
     "source": "Ahmedabad",
     "destination": "Indore",
@@ -498,7 +531,7 @@
     "additional_info": "New aircraft"
   },
   {
-    "_id": "6a0f135dd02866300d665c65",
+    "_id": "6a11d6ce7769a9deb910272c",
     "airline": "Akasa Air",
     "source": "Cochin",
     "destination": "Nagpur",
@@ -513,7 +546,7 @@
     "additional_info": "No info"
   },
   {
-    "_id": "6a0f135dd02866300d665c64",
+    "_id": "6a11d6ce7769a9deb910272b",
     "airline": "AirAsia India",
     "source": "Bangalore",
     "destination": "Ahmedabad",
@@ -528,7 +561,7 @@
     "additional_info": "New aircraft"
   },
   {
-    "_id": "6a0f135dd02866300d665c63",
+    "_id": "6a11d6ce7769a9deb910272a",
     "airline": "Alliance Air",
     "source": "Chennai",
     "destination": "Guwahati",
@@ -543,7 +576,7 @@
     "additional_info": "Red-eye flight"
   },
   {
-    "_id": "6a0f135dd02866300d665c62",
+    "_id": "6a11d6ce7769a9deb9102729",
     "airline": "Star Air",
     "source": "Varanasi",
     "destination": "Bangalore",
@@ -558,7 +591,7 @@
     "additional_info": "New aircraft"
   },
   {
-    "_id": "6a0f135dd02866300d665c61",
+    "_id": "6a11d6ce7769a9deb9102728",
     "airline": "Vistara",
     "source": "Hyderabad",
     "destination": "Delhi",
@@ -573,7 +606,7 @@
     "additional_info": "No info"
   },
   {
-    "_id": "6a0f135dd02866300d665c60",
+    "_id": "6a11d6ce7769a9deb9102727",
     "airline": "GoAir",
     "source": "Goa",
     "destination": "Indore",
@@ -588,7 +621,7 @@
     "additional_info": "No info"
   },
   {
-    "_id": "6a0f135dd02866300d665c5f",
+    "_id": "6a11d6ce7769a9deb9102726",
     "airline": "IndiGo",
     "source": "Varanasi",
     "destination": "Guwahati",
@@ -603,7 +636,7 @@
     "additional_info": "New aircraft"
   },
   {
-    "_id": "6a0f135dd02866300d665c5e",
+    "_id": "6a11d6ce7769a9deb9102725",
     "airline": "AirAsia India",
     "source": "Bangalore",
     "destination": "Guwahati",
@@ -618,7 +651,7 @@
     "additional_info": "Limited seats"
   },
   {
-    "_id": "6a0f135dd02866300d665c5d",
+    "_id": "6a11d6ce7769a9deb9102724",
     "airline": "Akasa Air",
     "source": "Mumbai",
     "destination": "Cochin",
@@ -633,7 +666,7 @@
     "additional_info": "Limited seats"
   },
   {
-    "_id": "6a0f135dd02866300d665c5c",
+    "_id": "6a11d6ce7769a9deb9102723",
     "airline": "GoAir",
     "source": "Nagpur",
     "destination": "Delhi",
@@ -648,7 +681,7 @@
     "additional_info": "1 Long layover"
   },
   {
-    "_id": "6a0f135dd02866300d665c5b",
+    "_id": "6a11d6ce7769a9deb9102722",
     "airline": "Star Air",
     "source": "Hyderabad",
     "destination": "Nagpur",
@@ -663,7 +696,7 @@
     "additional_info": "Business class available"
   },
   {
-    "_id": "6a0f135dd02866300d665c5a",
+    "_id": "6a11d6ce7769a9deb9102721",
     "airline": "IndiGo",
     "source": "Guwahati",
     "destination": "Cochin",
@@ -678,7 +711,7 @@
     "additional_info": "1 Long layover"
   },
   {
-    "_id": "6a0f135dd02866300d665c59",
+    "_id": "6a11d6ce7769a9deb9102720",
     "airline": "IndiGo",
     "source": "Hyderabad",
     "destination": "Jaipur",
@@ -693,7 +726,7 @@
     "additional_info": "New aircraft"
   },
   {
-    "_id": "6a0f135dd02866300d665c58",
+    "_id": "6a11d6ce7769a9deb910271f",
     "airline": "Alliance Air",
     "source": "Raipur",
     "destination": "Delhi",
@@ -708,7 +741,7 @@
     "additional_info": "No info"
   },
   {
-    "_id": "6a0f135dd02866300d665c57",
+    "_id": "6a11d6ce7769a9deb910271e",
     "airline": "TruJet",
     "source": "Varanasi",
     "destination": "Patna",
@@ -721,35 +754,5 @@
     "price": 12061,
     "date_of_journey": "2023-04-09",
     "additional_info": "Extra baggage allowed"
-  },
-  {
-    "_id": "6a0f135dd02866300d665c56",
-    "airline": "SpiceJet",
-    "source": "Indore",
-    "destination": "Bhubaneswar",
-    "route": "IND-KOL-GUW-CHE-BHU",
-    "departure_time": "06:47",
-    "arrival_time": "05:12",
-    "duration": "6h 30min",
-    "duration_minutes": 390,
-    "stops": 3,
-    "price": 13110,
-    "date_of_journey": "2020-03-12",
-    "additional_info": "In-flight meal not included"
-  },
-  {
-    "_id": "6a0f135dd02866300d665c55",
-    "airline": "Air India",
-    "source": "Hyderabad",
-    "destination": "Lucknow",
-    "route": "HYD-LUC",
-    "departure_time": "02:22",
-    "arrival_time": "09:57",
-    "duration": "5h 0min",
-    "duration_minutes": 300,
-    "stops": 0,
-    "price": 7827,
-    "date_of_journey": "2022-05-10",
-    "additional_info": "Business class available"
   }
 ]

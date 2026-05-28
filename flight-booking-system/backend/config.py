@@ -1,7 +1,6 @@
 import os
 from datetime import timedelta
 
-
 class Settings:
     APP_NAME = "Flight Booking & Recommendation System"
     MONGO_URI = os.getenv("MONGO_URI", "mongodb://localhost:27017")
